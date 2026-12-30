@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "source": "CNN Business — Fear & Greed Index",
   "window": 252,
   "z_levels": [
@@ -8,79 +8,79 @@
     3
   ],
   "live": {
-    "value": 52.29,
+    "value": 49.17,
     "classification": "neutral",
     "classification_zh": "中性",
-    "as_of": "2026-12-28",
-    "previous_close": 54.29,
-    "previous_1_week": 43.26,
+    "as_of": "2026-12-29",
+    "previous_close": 52.29,
+    "previous_1_week": 48.89,
     "previous_1_month": 29.46,
-    "previous_1_year": 54.86
+    "previous_1_year": 47.89
   },
   "stats": {
     "n": 1260,
-    "first": "2021-12-20",
-    "last": "2026-12-28",
-    "mean": 47.4,
+    "first": "2021-12-21",
+    "last": "2026-12-29",
+    "mean": 47.42,
     "sd": 18.56,
-    "median": 48.3,
+    "median": 48.4,
     "min": 2.9,
     "max": 83.0,
-    "z": 0.26,
-    "percentile": 56.1,
-    "settled_value": 52.29,
-    "settled_date": "2026-12-28",
+    "z": 0.09,
+    "percentile": 50.9,
+    "settled_value": 49.17,
+    "settled_date": "2026-12-29",
     "settled_classification": "neutral",
-    "settled_z": 0.7
+    "settled_z": 0.5
   },
   "lookbacks": [
     {
       "label": "1 年",
       "n": 252,
-      "mean": 41.33,
-      "sd": 15.63,
+      "mean": 41.31,
+      "sd": 15.61,
       "lower1": 25.7,
-      "upper1": 57.0,
+      "upper1": 56.9,
       "lower2": 10.1,
-      "upper2": 72.6,
-      "z": 0.7,
-      "percentile": 71.0
+      "upper2": 72.5,
+      "z": 0.5,
+      "percentile": 69.0
     },
     {
       "label": "2 年",
       "n": 504,
-      "mean": 42.3,
-      "sd": 17.85,
+      "mean": 42.34,
+      "sd": 17.84,
       "lower1": 24.5,
       "upper1": 60.2,
-      "lower2": 6.6,
+      "lower2": 6.7,
       "upper2": 78.0,
-      "z": 0.56,
-      "percentile": 64.5
+      "z": 0.38,
+      "percentile": 61.9
     },
     {
       "label": "3 年",
       "n": 756,
-      "mean": 47.03,
-      "sd": 18.17,
-      "lower1": 28.9,
-      "upper1": 65.2,
+      "mean": 46.99,
+      "sd": 18.14,
+      "lower1": 28.8,
+      "upper1": 65.1,
       "lower2": 10.7,
-      "upper2": 83.4,
-      "z": 0.29,
-      "percentile": 57.5
+      "upper2": 83.3,
+      "z": 0.12,
+      "percentile": 52.8
     },
     {
       "label": "5 年",
       "n": 1260,
-      "mean": 47.4,
+      "mean": 47.42,
       "sd": 18.56,
-      "lower1": 28.8,
+      "lower1": 28.9,
       "upper1": 66.0,
       "lower2": 10.3,
       "upper2": 84.5,
-      "z": 0.26,
-      "percentile": 56.1
+      "z": 0.09,
+      "percentile": 50.9
     }
   ],
   "rows": [
@@ -20582,7 +20582,7 @@
       "lower1": 25.708562,
       "upper2": 72.763609,
       "lower2": 10.023547,
-      "upper3": 88.448625,
+      "upper3": 88.448624,
       "lower3": -5.661469
     },
     {
@@ -20613,16 +20613,29 @@
     },
     {
       "date": "2026-12-28",
-      "value": 52.2857,
+      "value": 50.7143,
       "classification": "neutral",
-      "mean": 41.333941,
-      "std": 15.633253,
-      "upper1": 56.967194,
-      "lower1": 25.700688,
-      "upper2": 72.600447,
-      "lower2": 10.067434,
-      "upper3": 88.2337,
-      "lower3": -5.565819
+      "mean": 41.327705,
+      "std": 15.62918,
+      "upper1": 56.956885,
+      "lower1": 25.698525,
+      "upper2": 72.586065,
+      "lower2": 10.069345,
+      "upper3": 88.215245,
+      "lower3": -5.559836
+    },
+    {
+      "date": "2026-12-29",
+      "value": 49.1714,
+      "classification": "neutral",
+      "mean": 41.305143,
+      "std": 15.613667,
+      "upper1": 56.91881,
+      "lower1": 25.691475,
+      "upper2": 72.532477,
+      "lower2": 10.077808,
+      "upper3": 88.146145,
+      "lower3": -5.53586
     }
   ]
 }
