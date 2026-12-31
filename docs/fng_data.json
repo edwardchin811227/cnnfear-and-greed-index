@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source": "CNN Business — Fear & Greed Index",
   "window": 252,
   "z_levels": [
@@ -8,79 +8,79 @@
     3
   ],
   "live": {
-    "value": 49.17,
-    "classification": "neutral",
-    "classification_zh": "中性",
-    "as_of": "2026-12-29",
-    "previous_close": 52.29,
-    "previous_1_week": 48.89,
-    "previous_1_month": 29.46,
-    "previous_1_year": 47.89
+    "value": 44.43,
+    "classification": "fear",
+    "classification_zh": "恐懼",
+    "as_of": "2026-12-30",
+    "previous_close": 49.17,
+    "previous_1_week": 51.74,
+    "previous_1_month": 30.03,
+    "previous_1_year": 46.11
   },
   "stats": {
     "n": 1260,
-    "first": "2021-12-21",
-    "last": "2026-12-29",
-    "mean": 47.42,
-    "sd": 18.56,
+    "first": "2021-12-22",
+    "last": "2026-12-30",
+    "mean": 47.43,
+    "sd": 18.55,
     "median": 48.4,
     "min": 2.9,
     "max": 83.0,
-    "z": 0.09,
-    "percentile": 50.9,
-    "settled_value": 49.17,
-    "settled_date": "2026-12-29",
-    "settled_classification": "neutral",
-    "settled_z": 0.5
+    "z": -0.16,
+    "percentile": 44.2,
+    "settled_value": 44.43,
+    "settled_date": "2026-12-30",
+    "settled_classification": "fear",
+    "settled_z": 0.2
   },
   "lookbacks": [
     {
       "label": "1 年",
       "n": 252,
-      "mean": 41.31,
+      "mean": 41.3,
       "sd": 15.61,
       "lower1": 25.7,
       "upper1": 56.9,
       "lower2": 10.1,
       "upper2": 72.5,
-      "z": 0.5,
-      "percentile": 69.0
+      "z": 0.2,
+      "percentile": 59.9
     },
     {
       "label": "2 年",
       "n": 504,
-      "mean": 42.34,
+      "mean": 42.36,
       "sd": 17.84,
       "lower1": 24.5,
       "upper1": 60.2,
       "lower2": 6.7,
       "upper2": 78.0,
-      "z": 0.38,
-      "percentile": 61.9
+      "z": 0.12,
+      "percentile": 55.4
     },
     {
       "label": "3 年",
       "n": 756,
-      "mean": 46.99,
-      "sd": 18.14,
+      "mean": 46.94,
+      "sd": 18.1,
       "lower1": 28.8,
-      "upper1": 65.1,
+      "upper1": 65.0,
       "lower2": 10.7,
-      "upper2": 83.3,
-      "z": 0.12,
-      "percentile": 52.8
+      "upper2": 83.2,
+      "z": -0.14,
+      "percentile": 45.2
     },
     {
       "label": "5 年",
       "n": 1260,
-      "mean": 47.42,
-      "sd": 18.56,
+      "mean": 47.43,
+      "sd": 18.55,
       "lower1": 28.9,
       "upper1": 66.0,
       "lower2": 10.3,
       "upper2": 84.5,
-      "z": 0.09,
-      "percentile": 50.9
+      "z": -0.16,
+      "percentile": 44.2
     }
   ],
   "rows": [
@@ -20626,16 +20626,29 @@
     },
     {
       "date": "2026-12-29",
-      "value": 49.1714,
+      "value": 51.2571,
       "classification": "neutral",
-      "mean": 41.305143,
-      "std": 15.613667,
-      "upper1": 56.91881,
-      "lower1": 25.691475,
-      "upper2": 72.532477,
-      "lower2": 10.077808,
-      "upper3": 88.146145,
-      "lower3": -5.53586
+      "mean": 41.313419,
+      "std": 15.618406,
+      "upper1": 56.931825,
+      "lower1": 25.695013,
+      "upper2": 72.550231,
+      "lower2": 10.076607,
+      "upper3": 88.168637,
+      "lower3": -5.541799
+    },
+    {
+      "date": "2026-12-30",
+      "value": 44.4286,
+      "classification": "fear",
+      "mean": 41.2997,
+      "std": 15.614128,
+      "upper1": 56.913828,
+      "lower1": 25.685573,
+      "upper2": 72.527956,
+      "lower2": 10.071445,
+      "upper3": 88.142084,
+      "lower3": -5.542683
     }
   ]
 }
